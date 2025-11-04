@@ -32,7 +32,7 @@ achievements:
     - "Otimizei processo de build e carregamento de recursos, melhorando Web Vitals em 35%"
     - "Aumentei cobertura de testes de 50% para 90% em todos os projetos, reduzindo bugs e acelerando desenvolvimento"
     - "Colaborei ativamente com designers UI para melhorar experiência de utilizador das aplicações"
-order: 6
+order: 7
 ---
 
 ## Data-Driven Applications Development

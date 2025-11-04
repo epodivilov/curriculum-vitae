@@ -32,7 +32,7 @@ achievements:
     - "Coordenei integração técnica com equipas externas (Interest Account) para capacidades cross-funcionais"
     - "Participei ativamente na melhoria da UX junto com designers, analisei e otimizei processos de negócio"
     - "Forneci análise técnica de tarefas e decomposição para desenvolvimento eficiente de soluções enterprise"
-order: 2
+order: 3
 ---
 
 ## Fintech Platform Development

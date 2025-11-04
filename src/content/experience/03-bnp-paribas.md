@@ -26,7 +26,7 @@ achievements:
     - "Implementei funcionalidade em framework interno construído sobre Angular 1.5 e lit-html"
     - "Garanti qualidade do código através de testes unitários abrangentes usando Jasmine e Karma"
     - "Colaborei em grande equipe internacional em plataforma de negociação financeira de alta performance"
-order: 3
+order: 4
 ---
 
 ## Financial Trading Platform

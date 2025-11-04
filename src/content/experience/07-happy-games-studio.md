@@ -29,7 +29,7 @@ achievements:
     - "Criei sistema modular de componentes UI: janelas modais, formulários de entrada, listas roláveis de amigos"
     - "Reescrevi completamente painel administrativo de gestão de níveis de jQuery para componentes modulares React"
     - "Expandi funcionalidade do sistema administrativo: gestão de direitos de utilizadores, estatísticas de níveis, ordenação drag-and-drop para designers de jogos"
-order: 7
+order: 8
 ---
 
 ## Hybrid Game Development

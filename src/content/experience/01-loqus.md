@@ -31,7 +31,7 @@ achievements:
     - "Orquestrei fluxo de design system com extração automatizada de tokens do Figma para bases de código do produto e landing"
     - "Colaborei com equipe backend na arquitetura e implementação da API gRPC"
     - "Entreguei ecossistema frontend completo desde design de sistema até deploy em produção"
-order: 1
+order: 2
 ---
 
 ## AI Messenger Platform

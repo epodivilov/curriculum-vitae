@@ -32,7 +32,7 @@ achievements:
     - "Promovi melhores práticas: decomposição de tarefas, pequenos pull requests, melhoria de processos de revisão de código"
     - "Desenvolvi ferramentas internas em Electron para serviço de suporte ao cliente, automatizando operações rotineiras"
     - "Coordenei trabalho com equipas na implementação de abordagens modernas de desenvolvimento em grande organização tecnológica"
-order: 4
+order: 5
 ---
 
 ## Enterprise Platform Modernization

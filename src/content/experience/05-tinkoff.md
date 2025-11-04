@@ -32,7 +32,7 @@ achievements:
     - "Otimizei processos CI/CD, reduzindo tempo de build de 40 para 20 minutos (50% de melhoria)"
     - "Garanti consistência de design das aplicações em colaboração com equipa UI/UX"
     - "Participei em iniciativas educacionais: ensino na Tinkoff School, mentoria, participação na contratação de desenvolvedores"
-order: 5
+order: 6
 ---
 
 ## High-Load Entertainment Platform
