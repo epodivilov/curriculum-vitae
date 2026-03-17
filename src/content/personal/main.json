@@ -5,16 +5,16 @@
     "pt": "Evgenii Podivilov"
   },
   "title": {
-    "en": "Frontend Developer",
-    "ru": "Frontend Developer",
-    "pt": "Frontend Developer"
+    "en": "Engineering Lead",
+    "ru": "Engineering Lead",
+    "pt": "Líder de Engenharia"
   },
   "summary": {
-    "en": "Senior Frontend Developer with 8+ years of experience building high-load applications from AI messengers to fintech platforms. I specialize in the full frontend development cycle: from architecture and technical leadership to performance optimization. Experience with modern stack (React, TypeScript, Next.js, Electron) and mentoring teams in enterprise environments.",
-    "ru": "Senior Frontend Developer с 8+ годами опыта создания высоконагруженных приложений от AI-мессенджеров до финтех-платформ. Специализируюсь на полном цикле frontend-разработки: от архитектуры и технического лидерства до оптимизации производительности. Опыт работы с современным стеком (React, TypeScript, Next.js, Electron) и менторства команд в enterprise-среде.",
-    "pt": "Senior Frontend Developer com mais de 8 anos de experiência na criação de aplicações de alta carga, desde mensageiros de IA até plataformas fintech. Especializo-me no ciclo completo de desenvolvimento frontend: desde arquitetura e liderança técnica até otimização de performance. Experiência com stack moderno (React, TypeScript, Next.js, Electron) e mentoria de equipes em ambientes enterprise."
+    "en": "Engineering Lead with 9+ years of experience. Currently building AI developer tools at GitKraken and leading a small engineering team. Previously worked across fintech, enterprise MDM, and game development. Full-cycle frontend: React, TypeScript, Electron, Node.js.",
+    "ru": "Engineering Lead с 9+ годами опыта. Сейчас строю AI-инструменты для разработчиков в GitKraken и руковожу небольшой инженерной командой. Ранее работал в финтехе, enterprise MDM и геймдеве. Полный цикл фронтенда: React, TypeScript, Electron, Node.js.",
+    "pt": "Engineering Lead com 9+ anos de experiência. Atualmente construo ferramentas de IA para desenvolvedores no GitKraken e lidero uma pequena equipa de engenharia. Anteriormente trabalhei em fintech, enterprise MDM e desenvolvimento de jogos. Frontend de ciclo completo: React, TypeScript, Electron, Node.js."
   },
-  "yearsOfExperience": 8,
+  "yearsOfExperience": 9,
   "location": {
     "en": "Carcavelos, Portugal",
     "ru": "Каркавелуш, Португалия",
