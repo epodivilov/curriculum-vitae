@@ -9,23 +9,20 @@ endDate: "2024-05"
 technologies: ["Next.js", "TypeScript", "gRPC", "Protobuf"]
 achievements:
   en:
-    - "Developed financial platform for SME and freelancers in a team of 2 frontend developers"
+    - "Developed financial platform for SME and freelancers (Next.js, TypeScript) in a team of 2 frontend developers"
     - "Built multi-accounting, corporate card management and deposit account features"
-    - "Improved SEPA and international transfer interfaces"
-    - "Designed Protobuf schemas for frontend-backend interaction via gRPC"
-    - "Coordinated integration with external team on Interest Account feature"
+    - "Designed Protobuf schemas covering dozens of services — all frontend-backend communication went through gRPC"
+    - "Integrated Interest Account feature in collaboration with external team"
   ru:
-    - "Развивал финансовую платформу для SME и фрилансеров в команде из 2 frontend-разработчиков"
+    - "Развивал финансовую платформу для SME и фрилансеров (Next.js, TypeScript) в команде из 2 frontend-разработчиков"
     - "Реализовал мультиаккаунтинг, управление корпоративными картами и депозитные счета"
-    - "Улучшил интерфейсы SEPA и международных переводов"
-    - "Спроектировал Protobuf-схемы для взаимодействия frontend-backend через gRPC"
-    - "Координировал интеграцию с внешней командой по фиче Interest Account"
+    - "Спроектировал Protobuf-схемы для десятков сервисов — всё общение frontend-backend шло через gRPC"
+    - "Интегрировал фичу Interest Account совместно с внешней командой"
   pt:
-    - "Desenvolvi plataforma financeira para PME e freelancers numa equipa de 2 desenvolvedores frontend"
+    - "Desenvolvi plataforma financeira para PME e freelancers (Next.js, TypeScript) numa equipa de 2 desenvolvedores frontend"
     - "Implementei multi-contabilidade, gestão de cartões corporativos e contas de depósito"
-    - "Melhorei interfaces de transferências SEPA e internacionais"
-    - "Projetei esquemas Protobuf para interação frontend-backend via gRPC"
-    - "Coordenei integração com equipa externa na funcionalidade Interest Account"
+    - "Projetei esquemas Protobuf cobrindo dezenas de serviços — toda comunicação frontend-backend via gRPC"
+    - "Integrei funcionalidade Interest Account em colaboração com equipa externa"
 order: 3
 ---
 
@@ -36,9 +33,7 @@ order: 3
 **Product:**
 - Financial platform for SME and freelancers
 - Multi-accounting, corporate cards, deposit accounts
-- SEPA and international transfers
 
 **Technical:**
-- Next.js + TypeScript frontend
-- Protobuf schema design for gRPC communication
-- Cross-team integration
+- Next.js + TypeScript, all communication via gRPC/Protobuf
+- Cross-team integration on Interest Account feature

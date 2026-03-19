@@ -9,26 +9,20 @@ endDate: "2023-08"
 technologies: ["React", "TypeScript", "Angular", "Electron", "Jasmine", "Karma", "CI/CD"]
 achievements:
   en:
-    - "Led technical modernization of enterprise MDM platform"
-    - "Migrated legacy applications to TypeScript and modern development standards"
-    - "Built meta-framework for browser testing that sped up test writing for the team"
-    - "Optimized CI/CD pipelines and e2e tests"
-    - "Introduced task decomposition, small PRs, and improved code review processes"
-    - "Developed internal Electron tools for customer support"
+    - "Led technical modernization of enterprise MDM platform — migrated legacy applications to TypeScript"
+    - "Built meta-framework for browser testing — demo achieved 100% coverage of login page (all flows incl. SSO, password recovery) vs minimal coverage in existing e2e tests"
+    - "Developed internal Electron tools for customer support — used daily by dozens of engineers, still in production"
+    - "Introduced task decomposition, small PRs, and structured code review processes"
   ru:
-    - "Вёл техническую модернизацию enterprise MDM платформы"
-    - "Мигрировал legacy-приложения на TypeScript и современные стандарты разработки"
-    - "Создал мета-фреймворк для браузерного тестирования, ускоривший написание тестов в команде"
-    - "Оптимизировал CI/CD пайплайны и e2e тесты"
-    - "Внедрил декомпозицию задач, small PR и улучшил процессы код-ревью"
-    - "Разработал внутренние Electron-инструменты для службы поддержки"
+    - "Вёл техническую модернизацию enterprise MDM платформы — мигрировал legacy-приложения на TypeScript"
+    - "Создал мета-фреймворк для браузерного тестирования — демо покрыло логин-страницу на 100% (все флоу вкл. SSO, восстановление пароля) против минимального покрытия в существующих e2e тестах"
+    - "Разработал внутренние Electron-инструменты для службы поддержки — используются ежедневно десятками инженеров, до сих пор в продакшене"
+    - "Внедрил декомпозицию задач, small PR и структурированные процессы код-ревью"
   pt:
-    - "Liderei modernização técnica da plataforma MDM enterprise"
-    - "Migrei aplicações legacy para TypeScript e padrões modernos de desenvolvimento"
-    - "Construí meta-framework para testes de navegador que acelerou escrita de testes na equipa"
-    - "Otimizei pipelines CI/CD e testes e2e"
-    - "Introduzi decomposição de tarefas, small PRs e melhorei processos de revisão de código"
-    - "Desenvolvi ferramentas internas em Electron para suporte ao cliente"
+    - "Liderei modernização técnica da plataforma MDM enterprise — migrei aplicações legacy para TypeScript"
+    - "Construí meta-framework para testes de navegador — demo alcançou 100% de cobertura da página de login (todos os fluxos incl. SSO, recuperação de senha) vs cobertura mínima nos testes e2e existentes"
+    - "Desenvolvi ferramentas internas em Electron para suporte ao cliente — usadas diariamente por dezenas de engenheiros, ainda em produção"
+    - "Introduzi decomposição de tarefas, small PRs e processos estruturados de revisão de código"
 order: 5
 ---
 
@@ -41,7 +35,6 @@ order: 5
 
 **What I did:**
 - Legacy to TypeScript migration
-- Meta-framework for browser testing
-- CI/CD and e2e optimization
-- Internal Electron tools for support team
+- Meta-framework for browser testing (100% login page coverage vs minimal in existing e2e)
+- Internal Electron tools for support team (still in daily use)
 - Process improvements: task decomposition, small PRs, code review

@@ -10,9 +10,9 @@
     "pt": "Líder de Engenharia"
   },
   "summary": {
-    "en": "Engineering Lead with 9+ years of experience. Currently building AI developer tools at GitKraken and leading a small engineering team. Previously worked across fintech, enterprise MDM, and game development. Full-cycle frontend: React, TypeScript, Electron, Node.js.",
-    "ru": "Engineering Lead с 9+ годами опыта. Сейчас строю AI-инструменты для разработчиков в GitKraken и руковожу небольшой инженерной командой. Ранее работал в финтехе, enterprise MDM и геймдеве. Полный цикл фронтенда: React, TypeScript, Electron, Node.js.",
-    "pt": "Engineering Lead com 9+ anos de experiência. Atualmente construo ferramentas de IA para desenvolvedores no GitKraken e lidero uma pequena equipa de engenharia. Anteriormente trabalhei em fintech, enterprise MDM e desenvolvimento de jogos. Frontend de ciclo completo: React, TypeScript, Electron, Node.js."
+    "en": "Engineering Lead with 9+ years of experience across fintech, enterprise platforms, and developer tools. Currently leading a team at GitKraken building AI-powered merge conflict resolution tool — from hackathon prototype to public preview in 5 months. TypeScript, React, Svelte, Node.js, Bun.",
+    "ru": "Engineering Lead с 9+ годами опыта в финтехе, enterprise-платформах и инструментах для разработчиков. Руковожу командой в GitKraken, строим инструмент AI-резолвинга мерж-конфликтов — от хакатон-прототипа до public preview за 5 месяцев. TypeScript, React, Svelte, Node.js, Bun.",
+    "pt": "Engineering Lead com 9+ anos de experiência em fintech, plataformas enterprise e ferramentas para desenvolvedores. Lidero equipa no GitKraken construindo ferramenta de resolução de conflitos de merge com IA — de protótipo de hackathon a preview público em 5 meses. TypeScript, React, Svelte, Node.js, Bun."
   },
   "yearsOfExperience": 9,
   "location": {

@@ -6,29 +6,26 @@ position:
   pt: "Desenvolvedor Frontend Sênior"
 startDate: "2024-05"
 endDate: "2024-09"
-technologies: ["Electron", "React", "TypeScript", "gRPC", "REST API", "Astro", "Tailwind CSS", "Monorepo", "CI/CD", "Design Systems", "Figma"]
+technologies: ["Electron", "React", "TypeScript", "gRPC", "Astro", "Tailwind CSS"]
 achievements:
   en:
-    - "Sole frontend developer on AI messenger supporting major LLM providers"
+    - "Sole frontend developer on AI messenger with ~500 registered users, supporting any LLM provider via OpenRouter"
     - "Built Electron desktop app and responsive web version with shared codebase"
-    - "Set up monorepo with CI/CD pipeline for automated testing and deployment"
-    - "Developed corporate landing page and blog on Astro + Tailwind CSS"
-    - "Implemented design system with automated Figma token extraction to product and landing codebases"
-    - "Collaborated with backend team on gRPC API design and integration"
+    - "Set up monorepo of 7+ packages (desktop, web, landing, design system, shared libraries) with CI/CD pipeline"
+    - "Developed corporate landing and blog on Astro + Tailwind CSS"
+    - "Implemented design system with automated Figma token extraction — later evolved into GitKraken's UI Kit"
   ru:
-    - "Единственный frontend-разработчик на AI-мессенджере с поддержкой основных LLM-провайдеров"
+    - "Единственный frontend-разработчик на AI-мессенджере с ~500 зарегистрированными пользователями, поддержка любого LLM-провайдера через OpenRouter"
     - "Разработал Electron десктоп-приложение и адаптивную веб-версию с общей кодовой базой"
-    - "Настроил монорепозиторий с CI/CD пайплайном для автоматического тестирования и деплоя"
+    - "Настроил монорепозиторий из 7+ пакетов (десктоп, веб, лендинг, дизайн-система, общие библиотеки) с CI/CD пайплайном"
     - "Разработал корпоративный лендинг и блог на Astro + Tailwind CSS"
-    - "Внедрил дизайн-систему с автоматической выгрузкой токенов из Figma в кодовые базы продукта и лендинга"
-    - "Работал с backend-командой над проектированием и интеграцией gRPC API"
+    - "Внедрил дизайн-систему с автоматической выгрузкой токенов из Figma — позже переросла в UI Kit для GitKraken"
   pt:
-    - "Único desenvolvedor frontend em messenger de IA com suporte aos principais provedores LLM"
+    - "Único desenvolvedor frontend em messenger de IA com ~500 utilizadores registados, suporte a qualquer provedor LLM via OpenRouter"
     - "Desenvolvi aplicação desktop Electron e versão web responsiva com base de código comum"
-    - "Configurei monorepo com pipeline CI/CD para testes automatizados e deploy"
+    - "Configurei monorepo de 7+ pacotes (desktop, web, landing, design system, bibliotecas partilhadas) com pipeline CI/CD"
     - "Desenvolvi landing corporativo e blog em Astro + Tailwind CSS"
-    - "Implementei design system com extração automatizada de tokens do Figma para bases de código do produto e landing"
-    - "Colaborei com equipa backend no design e integração da API gRPC"
+    - "Implementei design system com extração automatizada de tokens do Figma — mais tarde evoluiu para o UI Kit do GitKraken"
 order: 2
 ---
 
@@ -37,11 +34,10 @@ order: 2
 ### Senior Frontend Developer
 
 **Product:**
-- AI messenger supporting major LLM providers
+- AI messenger supporting any LLM provider via OpenRouter (~500 users)
 - Electron desktop app + responsive web version, shared codebase
-- Corporate landing page and blog on Astro + Tailwind CSS
+- Corporate landing and blog on Astro + Tailwind CSS
 
 **Infrastructure:**
-- Monorepo with CI/CD for testing and deployment
+- Monorepo of 7+ packages with CI/CD pipeline
 - Design system with automated Figma token extraction
-- gRPC API integration with backend team
